@@ -261,7 +261,7 @@ Run `bin/setup-profile --plan` in your fork for a guided starter profile.
 
 ### 🛠️ Latest Contributions
 
-- 🔗 <a href="https://github.com/Violet-Void/hearth.nvim"><code>Violet-Void/hearth.nvim</code></a> • <strong>5 commits</strong> • 2026-11-28
+- 🔗 <a href="https://github.com/Violet-Void/hearth.nvim"><code>Violet-Void/hearth.nvim</code></a> • <strong>4 commits</strong> • 2026-11-28
   <br>
   <sub>Calm, procedural sound for Neovim: warm event sounds and ambient fire, wind and water. Built on player-one.nvim (MIT).</sub>
 
@@ -307,7 +307,7 @@ Run `bin/setup-profile --plan` in your fork for a guided starter profile.
 
 _Commit contribution totals are based on the top 100 contribution repositories._
 
-🔒 Private activity: 4501 pull requests · at least 20749 commits
+🔒 Private activity: 4527 pull requests · at least 19954 commits
 <!--END_SECTION:activity-->
 
 </details>
