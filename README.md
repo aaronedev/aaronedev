@@ -219,6 +219,9 @@ Run `bin/setup-profile --plan` in your fork for a guided starter profile.
 <!--START_SECTION:activity-->
 ### 🔁 Fresh Pull Requests
 
+- 🟢 <a href="https://github.com/aaronedev/satisfactory-bps/pull/1"><strong>feat(scripts): verify generated blueprints against geometry and a spec</strong></a><br>
+  <sub><a href="https://github.com/aaronedev/satisfactory-bps"><code>aaronedev/satisfactory-bps</code></a> • 2026-12-07 • MERGED</sub>
+
 - 🟢 <a href="https://github.com/Violet-Void/hearth.nvim/pull/5"><strong>fix(audio): never write stream errors to stderr and filter ALSA poll errno -4</strong></a><br>
   <sub><a href="https://github.com/Violet-Void/hearth.nvim"><code>Violet-Void/hearth.nvim</code></a> • 2026-11-25 • MERGED</sub>
   <br>
@@ -251,11 +254,6 @@ Run `bin/setup-profile --plan` in your fork for a guided starter profile.
 
 - 🟢 <a href="https://github.com/aaronedev/aaronedev/pull/30"><strong>feat(profile): replace personal GitHub cards with Violet-Void statistics</strong></a><br>
   <sub><a href="https://github.com/aaronedev/aaronedev"><code>aaronedev/aaronedev</code></a> • 2026-11-04 • MERGED</sub>
-  <br>
-  <sub>github profile aaronedev</sub>
-
-- 🟢 <a href="https://github.com/aaronedev/aaronedev/pull/29"><strong>fix(profile): include more languages and public org repositories in stats</strong></a><br>
-  <sub><a href="https://github.com/aaronedev/aaronedev"><code>aaronedev/aaronedev</code></a> • 2026-10-31 • MERGED</sub>
   <br>
   <sub>github profile aaronedev</sub>
 
@@ -307,7 +305,7 @@ Run `bin/setup-profile --plan` in your fork for a guided starter profile.
 
 _Commit contribution totals are based on the top 100 contribution repositories._
 
-🔒 Private activity: 4752 pull requests · at least 20199 commits
+🔒 Private activity: 4776 pull requests · at least 19748 commits
 <!--END_SECTION:activity-->
 
 </details>
