@@ -263,7 +263,7 @@ Run `bin/setup-profile --plan` in your fork for a guided starter profile.
   <br>
   <sub>Calm, procedural sound for Neovim: warm event sounds and ambient fire, wind and water. Built on player-one.nvim (MIT).</sub>
 
-- 🔗 <a href="https://github.com/aaronedev/nerdfont-icon-rofi-picker"><code>aaronedev/nerdfont-icon-rofi-picker</code></a> • <strong>29 commits</strong> • 2026-11-26
+- 🔗 <a href="https://github.com/aaronedev/nerdfont-icon-rofi-picker"><code>aaronedev/nerdfont-icon-rofi-picker</code></a> • <strong>21 commits</strong> • 2026-11-26
   <br>
   <sub>A simple rofi-based picker for nerd font icons. Browse through thousands of icons with fuzzy search and copy them to you</sub>
 
@@ -305,7 +305,7 @@ Run `bin/setup-profile --plan` in your fork for a guided starter profile.
 
 _Commit contribution totals are based on the top 100 contribution repositories._
 
-🔒 Private activity: 5120 pull requests · at least 19686 commits
+🔒 Private activity: 5166 pull requests · at least 19440 commits
 <!--END_SECTION:activity-->
 
 </details>
